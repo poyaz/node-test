@@ -1,0 +1,24 @@
+{
+  "name": "@node-test/test",
+  "version": "0.1.0",
+  "description": "",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build:node": "tspc",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {},
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "ts-patch": "^3.3.0",
+    "typescript": "^5.9.2",
+    "typescript-transform-paths": "^3.5.5"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/poyaz/node-test.git"
+  }
+}

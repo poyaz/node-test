@@ -1,0 +1,18 @@
+# source
+src
+package-lock.json
+tslint.json
+tsconfig.json
+.prettierrc
+.commitlintrc.json
+.eslintignore
+.eslintrc.js
+
+# github
+.github
+CONTRIBUTING.md
+renovate.json
+.release-it.json
+
+# ci
+.circleci
